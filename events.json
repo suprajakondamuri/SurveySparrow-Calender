@@ -1,0 +1,50 @@
+[
+  {
+    "id": "e1",
+    "title": "Team Standup",
+    "date": "2025-11-08",
+    "time": "09:30",
+    "durationMinutes": 30,
+    "color": "#a78bfa"
+  },
+  {
+    "id": "e2",
+    "title": "Product Demo",
+    "date": "2025-11-11",
+    "time": "14:00",
+    "durationMinutes": 60,
+    "color": "#60a5fa"
+  },
+  {
+    "id": "e3",
+    "title": "Interview — Candidate A",
+    "date": "2025-11-11",
+    "time": "14:00",
+    "durationMinutes": 30,
+    "color": "#fca5a5"
+  },
+  {
+    "id": "e4",
+    "title": "Design Review",
+    "date": "2025-11-20",
+    "time": "11:00",
+    "durationMinutes": 45,
+    "color": "#86efac"
+  },
+  {
+    "id": "e5",
+    "title": "All Hands",
+    "date": "2025-11-01",
+    "time": "16:00",
+    "durationMinutes": 60,
+    "color": "#fbbf24"
+  },
+  {
+    "id": "e6",
+    "title": "Pair Programming",
+    "date": "2025-11-08",
+    "time": "09:30",
+    "durationMinutes": 60,
+    "color": "#fb7185"
+  }
+]
